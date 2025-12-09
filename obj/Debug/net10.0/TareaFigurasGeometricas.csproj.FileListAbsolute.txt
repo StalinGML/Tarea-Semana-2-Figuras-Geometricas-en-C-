@@ -1,0 +1,14 @@
+C:\Users\Windows\Documents\PROGRAMAS #C\TareaFigurasGeometricas\bin\Debug\net10.0\TareaFigurasGeometricas.exe
+C:\Users\Windows\Documents\PROGRAMAS #C\TareaFigurasGeometricas\bin\Debug\net10.0\TareaFigurasGeometricas.deps.json
+C:\Users\Windows\Documents\PROGRAMAS #C\TareaFigurasGeometricas\bin\Debug\net10.0\TareaFigurasGeometricas.runtimeconfig.json
+C:\Users\Windows\Documents\PROGRAMAS #C\TareaFigurasGeometricas\bin\Debug\net10.0\TareaFigurasGeometricas.dll
+C:\Users\Windows\Documents\PROGRAMAS #C\TareaFigurasGeometricas\bin\Debug\net10.0\TareaFigurasGeometricas.pdb
+C:\Users\Windows\Documents\PROGRAMAS #C\TareaFigurasGeometricas\obj\Debug\net10.0\TareaFigurasGeometricas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows\Documents\PROGRAMAS #C\TareaFigurasGeometricas\obj\Debug\net10.0\TareaFigurasGeometricas.AssemblyInfoInputs.cache
+C:\Users\Windows\Documents\PROGRAMAS #C\TareaFigurasGeometricas\obj\Debug\net10.0\TareaFigurasGeometricas.AssemblyInfo.cs
+C:\Users\Windows\Documents\PROGRAMAS #C\TareaFigurasGeometricas\obj\Debug\net10.0\TareaFigurasGeometricas.csproj.CoreCompileInputs.cache
+C:\Users\Windows\Documents\PROGRAMAS #C\TareaFigurasGeometricas\obj\Debug\net10.0\TareaFigurasGeometricas.dll
+C:\Users\Windows\Documents\PROGRAMAS #C\TareaFigurasGeometricas\obj\Debug\net10.0\refint\TareaFigurasGeometricas.dll
+C:\Users\Windows\Documents\PROGRAMAS #C\TareaFigurasGeometricas\obj\Debug\net10.0\TareaFigurasGeometricas.pdb
+C:\Users\Windows\Documents\PROGRAMAS #C\TareaFigurasGeometricas\obj\Debug\net10.0\TareaFigurasGeometricas.genruntimeconfig.cache
+C:\Users\Windows\Documents\PROGRAMAS #C\TareaFigurasGeometricas\obj\Debug\net10.0\ref\TareaFigurasGeometricas.dll
